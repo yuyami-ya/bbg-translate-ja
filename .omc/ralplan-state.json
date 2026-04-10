@@ -1,0 +1,28 @@
+{
+  "active": false,
+  "mode": "ralplan",
+  "iteration": 2,
+  "max_iterations": 5,
+  "plan_path": ".omc/plans/bytebytego-digest-ux-paid-articles.md",
+  "current_phase": "complete",
+  "last_verdict": "OKAY",
+  "user_decisions": {
+    "cli_shape": "A (translate mandatory, argless = latest)",
+    "substack_sample": "provided at tmp/paid-sample-spotify.html",
+    "parallel_failure": "B (English fallback per failed section)",
+    "vision_describe": "B (opt-in via --image-describe)",
+    "source_url_policy": "X (--source-url/--published-at optional, fallback canonical+mtime)"
+  },
+  "substack_dom_findings": {
+    "outer": "article.pencraft",
+    "body_container": "article > div > div.available-content > div.body",
+    "no_main": true,
+    "no_post_content": true,
+    "headings": "h2 only",
+    "images_relative_path": "./..._files/xxx.jpg",
+    "canonical_url_caveat": "substack.com/home/post/p-xxx, not original blog URL",
+    "no_published_time_meta": true
+  },
+  "started_at": "2026-04-09T02:00:00Z",
+  "task_description": "bytebytego-digest CLIのUX改善と有料記事対応。Must: (1)もっと簡単に使えるようにする、(2)有料記事対応(HTML貼り付け運用でも可)。Want: 画像の日本語化。懸念: 翻訳速度と品質。"
+}

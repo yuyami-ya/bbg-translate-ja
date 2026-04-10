@@ -1,0 +1,103 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1775833492678,
+  "projectRoot": "/Users/mii/develop/xtech/material/material/bytebytego-digest",
+  "techStack": {
+    "languages": [
+      {
+        "name": "Python",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "pyproject.toml"
+        ]
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "pytest",
+        "version": null,
+        "category": "testing"
+      }
+    ],
+    "packageManager": null,
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": "pytest",
+    "lintCommand": "ruff check",
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "src",
+      "tests"
+    ],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "output": {
+      "path": "output",
+      "purpose": null,
+      "fileCount": 4,
+      "lastAccessed": 1775833492637,
+      "keyFiles": [
+        "2026-04-01-datadog-がデータレプリケーションを再定義した方法.md",
+        "2026-04-01-datadogはいかにデータレプリケーションを再定義したか-2.md",
+        "2026-04-01-datadogはいかにデータレプリケーションを再定義したか.md",
+        "2026-04-02-database-performance-strategies-and-their-hidden-costs.md"
+      ]
+    },
+    "prompts": {
+      "path": "prompts",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1775833492657,
+      "keyFiles": [
+        "README.md"
+      ]
+    },
+    "src": {
+      "path": "src",
+      "purpose": "Source code",
+      "fileCount": 0,
+      "lastAccessed": 1775833492658,
+      "keyFiles": []
+    },
+    "tests": {
+      "path": "tests",
+      "purpose": "Test files",
+      "fileCount": 8,
+      "lastAccessed": 1775833492659,
+      "keyFiles": [
+        "__init__.py",
+        "test_bundler.py",
+        "test_cli_dispatch.py",
+        "test_config_provider_resolution.py",
+        "test_extractor_isolate.py"
+      ]
+    },
+    "tmp": {
+      "path": "tmp",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1775833492661,
+      "keyFiles": [
+        "(1) How Spotify Ships to 675 Million Users Every Week Without Breaking Things.html"
+      ]
+    }
+  },
+  "hotPaths": [],
+  "userDirectives": []
+}
